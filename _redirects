@@ -3,3 +3,10 @@
 /silver-alginate-dressing       /silver-alginate-dressing-AD14  301
 /super-absorbent-dressing-sap-with-silicone-adhesive-border.html  /super-absorbent-dressing  301
 /super-absorbent-dressing-sap-with-silicone-adhesive-border       /super-absorbent-dressing  301
+# Retired product pages -> the same product inside the catalog (wound-care?prod= opens its detail panel)
+/cold-bandage.html  /wound-care?prod=Cold%20Bandage  301
+/cold-bandage       /wound-care?prod=Cold%20Bandage  301
+/pbt-bandage.html   /wound-care?prod=PBT%20Bandage   301
+/pbt-bandage        /wound-care?prod=PBT%20Bandage   301
+/silk-tape.html     /wound-care?prod=Silk%20Tape     301
+/silk-tape          /wound-care?prod=Silk%20Tape     301
